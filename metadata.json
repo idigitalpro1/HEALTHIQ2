@@ -1,0 +1,10 @@
+{
+  "name": "Remix: The Villager: South Denver Health Intelligence",
+  "description": "Interactive anatomy-based specialist matching and AI health advocacy for the South Denver community.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
